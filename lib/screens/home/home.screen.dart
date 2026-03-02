@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:quiz/screen/question/question.add.screen.dart';
-import 'package:quiz/screen/question/question.view.screen.dart';
+import 'package:quiz/screens/question/question.add.screen.dart';
+import 'package:quiz/screens/question/question.view.screen.dart';
 import 'package:quiz/states/quiz.state.dart';
 import 'package:quiz/widgets/quiz/card/quiz.card.dart';
 import 'package:quiz/widgets/quiz/empty/quiz.empty.dart';

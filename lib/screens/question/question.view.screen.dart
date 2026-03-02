@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:quiz/models/quiz.model.dart';
-import 'package:quiz/screen/question/question.edit.screen.dart';
+import 'package:quiz/screens/question/question.edit.screen.dart';
 import 'package:quiz/states/quiz.state.dart';
 
 class QuestionViewScreen extends StatefulWidget {

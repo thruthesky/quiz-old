@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:quiz/screen/question/question.view.screen.dart';
+import 'package:quiz/screens/question/question.view.screen.dart';
 import 'package:quiz/services/quiz.service.dart';
 import 'package:quiz/states/quiz.state.dart';
 import 'package:quiz/models/quiz.model.dart';

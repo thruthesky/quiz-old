@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:quiz/models/quiz.model.dart';
-import 'package:quiz/screen/home/home.screen.dart';
-import 'package:quiz/screen/question/question.add.screen.dart';
-import 'package:quiz/screen/question/question.edit.screen.dart';
-import 'package:quiz/screen/question/question.view.screen.dart';
+import 'package:quiz/screens/home/home.screen.dart';
+import 'package:quiz/screens/question/question.add.screen.dart';
+import 'package:quiz/screens/question/question.edit.screen.dart';
+import 'package:quiz/screens/question/question.view.screen.dart';
 import 'package:quiz/states/quiz.state.dart';
 
 final GlobalKey<NavigatorState> globalNavigatorKey =
